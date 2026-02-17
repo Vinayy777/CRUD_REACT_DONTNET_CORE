@@ -1,0 +1,28 @@
+.crude-container {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  margin: 0 !important;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+.crud-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  table-layout: fixed;
+  /* Even column distribution */
+}
+
+.crud-table th,
+.crud-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #dee2e6;
+}
+
+.crud-table thead th {
+  background-color: #343a40;
+  color: white;
+}

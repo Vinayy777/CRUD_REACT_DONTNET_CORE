@@ -1,0 +1,6 @@
+@CRUD_USING_REACT_HostAddress = http://localhost:5126
+
+GET {{CRUD_USING_REACT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
